@@ -423,3 +423,9 @@ cloud-native-ops-roadmap.html  云原生运维学习路线
 ### 现在能开始故障实验吗？
 
 可以。在WSL Ubuntu中先确认`kubelab doctor`没有必需项失败、`kubelab context inspect`显示`trusted`，然后运行`kubelab list`并选择一个实验执行`kubelab start <lab-id>`。
+
+## 许可证
+
+本项目的原创代码和文档采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。除第 2 条列明的 Anthropic 及其他排除对象外，使用者可以使用、修改、分发和销售本项目。再分发时须保留版权和许可声明，并将第 2 条的限制传递给下游。
+
+第三方组件和素材仍按各自的许可条款使用。
